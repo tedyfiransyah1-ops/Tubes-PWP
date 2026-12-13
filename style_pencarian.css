@@ -1,0 +1,57 @@
+body { 
+    font-family: Arial, sans-serif; 
+    max-width: 850px; 
+    margin: 24px auto; 
+    line-height: 1.5; 
+    color: #222;
+}
+
+table { 
+    width: 100%; 
+    border-collapse: collapse; 
+    margin-top: 12px; 
+}
+
+th, td { 
+    border: 1px solid #ccc; 
+    padding: 8px; text-align: center; 
+}
+
+th { 
+    background: #f4f4f4; 
+}
+
+td.kiri { 
+    text-align: left; 
+}
+
+.box { 
+    border: 1px solid #ccc; 
+    padding: 16px; 
+    border-radius: 6px; 
+    margin-bottom: 20px; }
+
+input, select { 
+    width: 100%; 
+    padding: 7px; 
+    box-sizing: border-box; 
+    margin-top: 4px; }
+
+button { 
+    padding: 8px 14px; 
+    cursor: pointer; 
+    margin-top: 12px; }
+
+.error { 
+    background: #ffeaea; 
+    border: 1px solid #d9534f; 
+    color: #a94442; 
+    padding: 10px; 
+    margin-bottom: 12px; }
+
+.sukses { 
+    background: #eafaf1; 
+    border: 1px solid #2ecc71; 
+    color: #1e8449; 
+    padding: 10px; 
+    margin-bottom: 12px; }
